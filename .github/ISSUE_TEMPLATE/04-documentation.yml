@@ -1,0 +1,42 @@
+name: 📝 Documentation
+description: Report missing, wrong or unclear docs
+title: '[Docs]: '
+labels:
+- documentation
+body:
+- type: markdown
+  attributes:
+    value: Help us improve the documentation.
+- type: dropdown
+  id: kind
+  attributes:
+    label: Type of problem
+    options:
+    - Missing
+    - Incorrect
+    - Outdated
+    - Unclear
+  validations:
+    required: true
+- type: input
+  id: location
+  attributes:
+    label: Location
+    placeholder: File path or URL
+- type: textarea
+  id: details
+  attributes:
+    label: Details
+  validations:
+    required: true
+- type: textarea
+  id: suggestion
+  attributes:
+    label: Suggested change
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before submitting
+    options:
+    - label: I searched existing issues and found no duplicate
+      required: true

@@ -1,0 +1,66 @@
+name: 🐛 Bug report
+description: Report something that is not working
+title: '[Bug]: '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: Thanks for reporting. Remove passwords, tokens and personal data from anything you paste.
+- type: textarea
+  id: description
+  attributes:
+    label: What happened?
+    description: A clear summary of the problem.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    placeholder: '1. Go to ...
+
+      2. Click ...
+
+      3. See error'
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior
+  validations:
+    required: true
+- type: dropdown
+  id: severity
+  attributes:
+    label: Severity
+    options:
+    - Critical (crash or data loss)
+    - High (major feature broken)
+    - Medium (workaround exists)
+    - Low (minor or cosmetic)
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Version or commit
+    placeholder: v1.2.0 or a1b2c3d
+- type: input
+  id: environment
+  attributes:
+    label: Environment
+    placeholder: OS, browser, runtime versions
+- type: textarea
+  id: logs
+  attributes:
+    label: Logs
+    render: shell
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before submitting
+    options:
+    - label: I searched existing issues and found no duplicate
+      required: true

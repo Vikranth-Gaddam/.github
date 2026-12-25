@@ -1,0 +1,49 @@
+name: ⚡ Performance issue
+description: Something is slow or uses too many resources
+title: '[Performance]: '
+labels:
+- performance
+body:
+- type: markdown
+  attributes:
+    value: Include measurements where you can.
+- type: textarea
+  id: description
+  attributes:
+    label: What is slow or resource-heavy?
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How to reproduce
+  validations:
+    required: true
+- type: input
+  id: current
+  attributes:
+    label: Current measurement
+    placeholder: API responds in 4 s
+  validations:
+    required: true
+- type: input
+  id: target
+  attributes:
+    label: Target
+    placeholder: Under 500 ms
+- type: input
+  id: environment
+  attributes:
+    label: Environment and data size
+- type: textarea
+  id: profile
+  attributes:
+    label: Profiling output or logs
+    render: shell
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before submitting
+    options:
+    - label: I searched existing issues and found no duplicate
+      required: true

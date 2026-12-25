@@ -1,0 +1,38 @@
+name: ♻️ Refactor / tech debt
+description: Improve code without changing behavior
+title: '[Refactor]: '
+labels:
+- tech-debt
+body:
+- type: markdown
+  attributes:
+    value: For internal quality improvements.
+- type: textarea
+  id: current
+  attributes:
+    label: Current state
+  validations:
+    required: true
+- type: textarea
+  id: proposed
+  attributes:
+    label: Proposed change
+  validations:
+    required: true
+- type: textarea
+  id: benefit
+  attributes:
+    label: Why is it worth doing?
+  validations:
+    required: true
+- type: textarea
+  id: risks
+  attributes:
+    label: Risks and testing plan
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before submitting
+    options:
+    - label: I searched existing issues and found no duplicate
+      required: true

@@ -1,0 +1,39 @@
+name: ✅ Task
+description: A piece of development, maintenance or CI work
+title: '[Task]: '
+labels:
+- task
+body:
+- type: markdown
+  attributes:
+    value: Use for work that is neither a bug nor a new feature.
+- type: textarea
+  id: goal
+  attributes:
+    label: Goal
+    description: What needs to be done and why?
+  validations:
+    required: true
+- type: textarea
+  id: subtasks
+  attributes:
+    label: Checklist
+    placeholder: '- [ ] ...'
+- type: textarea
+  id: done
+  attributes:
+    label: Definition of done
+  validations:
+    required: true
+- type: input
+  id: dependencies
+  attributes:
+    label: Dependencies or blockers
+    placeholder: '#12, #34'
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before submitting
+    options:
+    - label: I searched existing issues and found no duplicate
+      required: true
